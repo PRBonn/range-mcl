@@ -1,0 +1,5 @@
+.git
+range_mcl_data
+data/07
+**/*.ply
+**/__pycache__
